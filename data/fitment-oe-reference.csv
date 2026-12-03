@@ -1,0 +1,25 @@
+make,model,chassis_code,year_start,year_end,part_category,position,oe_number,reference_url
+Hyundai,Sonata,,2015,2017,Control Arm,Front Lower Left,54500-C1000,https://www.nodemotive.com/fitment/hyundai/sonata/control-arms
+Hyundai,Sonata,,2015,2017,Control Arm,Front Lower Right,54501-C1000,https://www.nodemotive.com/fitment/hyundai/sonata/control-arms
+Hyundai,Sonata,,2011,2014,Control Arm,Front Lower Left,54500-3S000,https://www.nodemotive.com/fitment/hyundai/sonata/control-arms
+Hyundai,Sonata,,2011,2014,Control Arm,Front Lower Right,54501-3S000,https://www.nodemotive.com/fitment/hyundai/sonata/control-arms
+Hyundai,Elantra,,2011,2017,Control Arm,Front Lower Left,54500-3X000,https://www.nodemotive.com/fitment/hyundai/elantra/control-arms
+Hyundai,Elantra,,2011,2017,Control Arm,Front Lower Right,54501-3X000,https://www.nodemotive.com/fitment/hyundai/elantra/control-arms
+Hyundai,Elantra,,2021,2026,Control Arm,Front Lower Left,54500-AA100,https://www.nodemotive.com/fitment/hyundai/elantra/control-arms
+Hyundai,Elantra,,2021,2026,Control Arm,Front Lower Right,54501-AA100,https://www.nodemotive.com/fitment/hyundai/elantra/control-arms
+Hyundai,Tucson,,2016,2021,Control Arm,Front Lower Left,54500-D3000,https://www.nodemotive.com/fitment/hyundai/tucson/control-arms
+Hyundai,Tucson,,2016,2021,Control Arm,Front Lower Right,54501-D3000,https://www.nodemotive.com/fitment/hyundai/tucson/control-arms
+Hyundai,Tucson,TL,2016,2021,Control Arm,Front Lower Left,54500-D7000,https://www.nodemotive.com/fitment/hyundai/tucson/control-arms
+Hyundai,Tucson,TL,2016,2021,Control Arm,Front Lower Right,54501-D7000,https://www.nodemotive.com/fitment/hyundai/tucson/control-arms
+Hyundai,Elantra,MD,2010,2015,Tie Rod End,Front Inner,56540-3X000,https://www.nodemotive.com/fitment/hyundai/elantra/tie-rod-ends
+Hyundai,Elantra,HD,2006,2011,Tie Rod End,Front Outer Left,56820-2H000,https://www.nodemotive.com/fitment/hyundai/elantra/tie-rod-ends
+Hyundai,Elantra,,2011,2017,Tie Rod End,Front Outer Left,56820-3X000,https://www.nodemotive.com/fitment/hyundai/elantra/tie-rod-ends
+Hyundai,Elantra,,2011,2017,Tie Rod End,Front Outer Right,56820-3X090,https://www.nodemotive.com/fitment/hyundai/elantra/tie-rod-ends
+Hyundai,Accent,RB,2011,2014,Tie Rod End,Inner,56540-0U500,https://www.nodemotive.com/fitment/hyundai/accent/tie-rod-ends
+Hyundai,Accent,RB,2010,2015,Tie Rod End,Front Outer Left,56820-0U000,https://www.nodemotive.com/fitment/hyundai/accent/tie-rod-ends
+Hyundai,Accent,,2011,2017,Tie Rod End,Front Outer Left,56820-0U500,https://www.nodemotive.com/fitment/hyundai/accent/tie-rod-ends
+Hyundai,Accent,,2010,2017,Tie Rod End,Front Outer Right,56820-0U590,https://www.nodemotive.com/fitment/hyundai/accent/tie-rod-ends
+Toyota,Camry,ACV40,2006,2011,Brake Pads,Front,04465-06090,https://www.nodemotive.com/fitment/toyota/camry/brake-pads
+Toyota,Camry,MCV20,1996,2001,Brake Pads,Front,04465-33130,https://www.nodemotive.com/fitment/toyota/camry/brake-pads
+Toyota,Camry,AXVA70,2017,2018,Brake Pads,Front,04465-33480,https://www.nodemotive.com/fitment/toyota/camry/brake-pads
+Toyota,Camry,MCV20,1999,2001,Brake Pads,Rear,04466-32030,https://www.nodemotive.com/fitment/toyota/camry/brake-pads
